@@ -1,15 +1,17 @@
 <!-- Profile README for shahriarbd10 -->
 
-<h1 align="center">Shahriar Hossain - Full Stack Developer in Dhaka, Bangladesh</h1>
-<h3 align="center">MERN Stack Developer | React, Next.js, Node.js, MongoDB | Real-Time Dashboards, SaaS Products, Cloud Automation</h3>
+<h1 align="center">Shahriar Hossain - Software Engineer (Full Stack) in Dhaka, Bangladesh</h1>
+<h3 align="center">Backend: Node.js, NestJS, TypeScript, PHP | React, Next.js | AI Features with LLM APIs | Real-Time Systems</h3>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0ea5e9,50:2563eb,100:a855f7&text=Shahriar%20Hossain&fontColor=ffffff&fontSize=44&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Real-time%20Systems%20%7C%20Cloud%20Learner&descAlignY=58&animation=fadeIn" alt="Shahriar Hossain - Full Stack Developer and MERN Stack Developer profile banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0ea5e9,50:2563eb,100:a855f7&text=Shahriar%20Hossain&fontColor=ffffff&fontSize=44&fontAlignY=40&desc=Software%20Engineer%20(Full%20Stack)%20%7C%20Backend%20%7C%20AI%20Features&descAlignY=58&animation=fadeIn" alt="Shahriar Hossain - Software Engineer (Full Stack) profile banner" width="100%" />
 </div>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-0ea5e9?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location: Dhaka, Bangladesh" />
+  <img src="https://img.shields.io/badge/Backend_Engineer-SM_Technology-2563eb?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Backend Engineer at SM Technology" />
   <a href="https://shahriarbd.com"><img src="https://img.shields.io/badge/Portfolio-shahriarbd.com-a855f7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Shahriar Hossain portfolio website" /></a>
+  <a href="https://linkedin.com/in/shahriarbd10"><img src="https://img.shields.io/badge/LinkedIn-shahriarbd10-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Shahriar Hossain on LinkedIn" /></a>
   <a href="mailto:shahriarsgr@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ef4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Shahriar Hossain" /></a>
 </div>
 
@@ -17,30 +19,33 @@
 
 ## About Me
 
-Hey! I am **Shahriar Hossain**, a **Full Stack Developer from Dhaka, Bangladesh** focused on **MERN stack development**, **real-time dashboards**, **SaaS products**, and **cloud-backed web applications**.
+Hi, I am **Shahriar Hossain**, a **Software Engineer (Full Stack) in Dhaka, Bangladesh**, strongest on the backend.
 
-I build practical software with **React**, **Next.js**, **Node.js**, **Express.js**, **MongoDB**, **TypeScript**, **WebSockets**, **MQTT**, and **Nginx**, turning product ideas into reliable, user-friendly applications.
+I am a **Backend Engineer at SM Technology**, where I build backends and AI features for overseas clients: **REST APIs in Node.js, NestJS and PHP** on **PostgreSQL, MySQL and MongoDB**, **React** frontends, and an **AI customer-support assistant that is live in production** for a European e-commerce client.
+
+Before that I built **real-time IoT dashboards at xFishery**, and since 2022 I have co-founded and led **Lex.AI**, a legal help platform for Bangladesh.
 
 ### Currently Exploring
 
-- Next.js 16, TypeScript, and Edge Functions
-- Cloud automation and scalable backend design
-- AI-assisted workflows and developer productivity
+- Event-driven systems with Kafka
+- Kubernetes for running services at scale
+- React Native for mobile
+- SLIs, SLOs and application performance monitoring
 
 ### Interests
 
-- Scalable SaaS systems and modern dashboards
-- Real-time data integration, IoT monitoring, and automation
-- Learning, debugging, and performance optimization
+- AI features that fail safely: evaluations, fallbacks and human handoff
+- Scalable backends, real-time data and clean API design
+- Legal tech and access to justice in Bangladesh
 
 ## Current Focus
 
 <div align="left">
   <ul>
-    <li>Building real-time monitoring products for aquaculture, IoT data, and operations dashboards</li>
-    <li>Shipping full-stack SaaS features across React frontends, Node.js APIs, databases, and cloud infrastructure</li>
-    <li>Exploring AI-assisted experiences for products like Lex.Ai and future workflow automation tools</li>
-    <li>Strengthening cloud automation, backend scalability, API design, and performance optimization</li>
+    <li>Building and running an AI customer-support assistant in production: tool calling, RAG, evaluation sets, fallbacks and handoff to a person</li>
+    <li>Shipping client backends end to end at SM Technology: APIs, payments, queues, CI/CD and deploys</li>
+    <li>Leading Lex.AI: legal answers in Bangla and English from a reviewed library, with the legal source for every answer</li>
+    <li>Testing what I ship: unit, integration, regression and load tests</li>
   </ul>
 </div>
 
@@ -49,8 +54,9 @@ I build practical software with **React**, **Next.js**, **Node.js**, **Express.j
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,php,mysql" alt="JavaScript TypeScript React Next.js Node.js Express MongoDB PHP MySQL skills" /><br/>
-  <img src="https://skillicons.dev/icons?i=python,flutter,dart,aws,nginx,arduino,git,vscode,html" alt="Python Flutter Dart AWS Nginx Arduino Git VS Code HTML skills" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,php,python,react,nextjs" alt="TypeScript JavaScript Node.js NestJS Express PHP Python React Next.js skills" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,tailwind,flutter,dart,html" alt="PostgreSQL MySQL MongoDB Redis Prisma Tailwind CSS Flutter Dart HTML skills" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,azure,nginx,linux,git,arduino,vscode" alt="Docker GitHub Actions AWS Azure Nginx Linux Git Arduino VS Code skills" />
 </div>
 
 ### Technical Skills Snapshot
@@ -59,9 +65,37 @@ I build practical software with **React**, **Next.js**, **Node.js**, **Express.j
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+
+**Backend & APIs**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat&logo=socketdotio&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ_Queues-DC382D?style=flat&logo=redis&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=eclipsemosquitto&logoColor=white)
+
+**Data**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+
+**AI & LLM**
+
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_(pgvector)-4169E1?style=flat)
+![Evals](https://img.shields.io/badge/AI_Evaluation_Sets-a855f7?style=flat)
 
 **Frontend**
 
@@ -70,19 +104,15 @@ I build practical software with **React**, **Next.js**, **Node.js**, **Express.j
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 
-**Backend & Data**
+**Testing, Cloud & Tools**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat&logo=socketdotio&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=eclipsemosquitto&logoColor=white)
-
-**Cloud & Tools**
-
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-269539?style=flat&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
@@ -95,35 +125,57 @@ I build practical software with **React**, **Next.js**, **Node.js**, **Express.j
 
 ## Featured Projects
 
+### AI Customer-Support Assistant (client work, private)
+
+An **AI support assistant live in production** for a European e-commerce client, built from the first line of code to production.
+
+**What it does:** answers customers in Danish and English, searches the catalogue, checks part compatibility, verifies orders and tracks shipments through **tool calls**, and hands the chat to a person when it is not sure.
+
+**How it stays safe:** schema-checked model output, a confidence threshold, evaluation sets that score tool choice, grounding, language and latency, and fallbacks instead of guesses.
+
+**Stack:** NestJS, Prisma, PostgreSQL (pgvector), Python FastAPI, LangGraph, OpenAI / Gemini, React, GitHub Actions, Azure
+
+---
+
+### [Vehicle Rental Management API](https://github.com/shahriarbd10/vehicle-rental-management-backend)
+
+A **REST API for vehicles, bookings, availability and monthly rental reports**, with concurrency-safe bookings (PostgreSQL row locking and transactions) and exact money arithmetic.
+
+**Quality:** 60 tests, including tests against a real PostgreSQL database; JWT, bcrypt, rate limiting, Helmet and strict validation.
+
+**Stack:** Node.js, Express 5, TypeScript, PostgreSQL, Knex, Vitest, Supertest
+
+---
+
 ### Xfishery Dashboard
 
 [Visit Website](https://xfishery.com) | [Demo Post](https://www.linkedin.com/posts/shahriarbd10_iot-aquaculture-smartaquaculture-activity-7386217565359915008-tkKs)
 
-An intelligent **IoT aquaculture monitoring dashboard** for real-time fishery operations, live sensor data, analytics, alerts, and scalable cloud-backed reporting.
+An **IoT aquaculture monitoring dashboard** for real-time fishery operations: live sensor data, analytics, alerts and cloud-backed reporting.
 
-**Role:** Built and supported full-stack dashboard features, real-time data flows, and operational monitoring experiences.
+**Role:** Software Engineer (2025). Built full-stack dashboard features and real-time data flows, and ran it on AWS.
 
-**Stack:** Node.js, React, WebSockets, MQTT, MongoDB, Nginx HTTPS
+**Stack:** Node.js, TypeScript, React, WebSockets, MQTT, MongoDB, AWS EC2, Nginx HTTPS
 
 ---
 
 ### [MediTrack Pharmacy SaaS](https://meditrack.shahriarbd.com)
 
-A **full-stack pharmacy SaaS application** for inventory management, invoicing, analytics, role-based access, and business workflow automation.
+A **full-stack pharmacy SaaS application** for inventory, invoicing, analytics, role-based access and business workflows.
 
-**Impact:** Streamlines pharmacy operations through one workflow for stock, billing, and reporting.
+**Impact:** One workflow for stock, billing and reporting.
 
-**Stack:** MERN Stack, JWT Auth, Cloud APIs, Nginx HTTPS
+**Stack:** MongoDB, Express, React, Node.js, JWT Auth, Nginx HTTPS
 
 ---
 
-### [Lex.Ai Legal Assistant](#)
+### Lex.AI Legal Help Platform
 
-A prototype **AI legal assistant** for legal workflow automation, document support, and conversational guidance.
+A **legal help platform for Bangladesh** that answers everyday legal questions in **Bangla and English** from a reviewed library, with the legal source for every answer.
 
-**Role:** Co-Founder - working on backend APIs and conversational logic.
+**Role:** Co-founder and Team Lead (2022 to present). Led an eight-member team from idea to a working product; wrote the SRS and built and deployed the backend. **Champion, DIU Accelerator Cup 2023.**
 
-*(Currently under prototype development)*
+**Stack:** FastAPI, PostgreSQL, Nginx, Linux
 
 ---
 
@@ -167,11 +219,12 @@ A prototype **AI legal assistant** for legal workflow automation, document suppo
 
 ## Highlights
 
-- Built **full-stack dashboards** with performance-focused React UI and modern UX
-- Integrated **ESP32**, **MQTT**, and **WebSocket** data into real-time monitoring systems
-- **Software Engineer at Xfishery** - managing cloud, IoT data, and dashboard architecture
-- **Co-Founder at Lex.Ai** - developing AI-powered legal assistant features and backend APIs
-- Always curious, learning, and exploring emerging technologies
+- **Backend Engineer at SM Technology** (Feb 2026 to present): built the backends of six client products end to end, with CI/CD, test and security gates, Docker builds and automatic rollback
+- Took an **AI customer-support assistant to production**: LLM tool calls, RAG with pgvector, evaluation sets, fallbacks and human handoff
+- **Load-tested a client API with 20,000 simulated signed-in users**: 826 to 838 requests per second, p95 under 700 ms, zero errors
+- **Software Engineer at xFishery** (2025): ESP32, MQTT and WebSocket data into real-time monitoring dashboards on AWS
+- **Co-founder and Team Lead at Lex.AI** (2022 to present): **Champion, DIU Accelerator Cup 2023**
+- B.Sc. in Computer Science and Engineering, Daffodil International University
 
 ---
 
@@ -187,5 +240,5 @@ A prototype **AI legal assistant** for legal workflow automation, document suppo
 ---
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=20&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Exploring+Technology+with+Curiosity;Building+Scalable+Full+Stack+Applications;Learning%2C+Fixing%2C+and+Improving+Every+Day" alt="Shahriar Hossain builds scalable full-stack applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=20&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Software+Engineer+(Full+Stack);Backend+APIs%2C+AI+Features+and+Real-Time+Systems;Built%2C+Tested+and+Run+in+Production" alt="Shahriar Hossain: backend APIs, AI features and real-time systems, built, tested and run in production" />
 </div>
